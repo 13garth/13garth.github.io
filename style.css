@@ -1,0 +1,42 @@
+* {box-sizing:border-box}
+:root {color-scheme:dark; --mint:#85f5d6; --line:#31364b}
+body {margin:auto; width:min(1100px,90%); font:normal 18px/1.6 "Segoe UI",Arial,sans-serif; background:#0a0d18; color:#f8faff}
+header,footer,nav {display:flex; align-items:center; justify-content:space-between}
+header {padding:20px 0; border-bottom:1px solid var(--line)}
+nav {gap:clamp(14px,3vw,42px)}
+a {color:inherit; font-size:1rem; font-weight:600; text-decoration:none}
+a:hover,a:focus-visible {color:var(--mint); text-decoration:underline; text-underline-offset:5px}
+:focus-visible {outline:2px solid var(--mint); outline-offset:5px}
+.mark {font-size:30px; letter-spacing:-2px; font-weight:800}
+span,.label,footer a:first-child,.feature a {color:var(--mint)}
+p,dd {color:#bfc7da}
+.label {font:600 .82rem/1.6 Consolas,monospace; text-transform:uppercase; letter-spacing:.12em; margin:0}
+.intro {padding:clamp(58px,7vw,100px) 0}
+h1,h2 {line-height:1.04; letter-spacing:-.055em; margin:18px 0}
+h1 {font-size:clamp(44px,12.7vw,154px); margin-left:-.055em}
+.intro p:not(.label) {max-width:680px; font-size:clamp(19px,2vw,24px); margin:24px 0 32px}
+.button {display:inline-block; padding:12px 20px; margin-right:22px; background:var(--mint); color:#0a0d18; border-radius:8px}
+.button:hover,.button:focus-visible {background:white; color:#0a0d18}
+.feature,.finance,dl {display:grid; grid-template-columns:1fr 1fr; gap:5%}
+.feature {background:#101426; border:1px solid #383e5b; border-radius:22px; align-items:center; padding:5% 0 5% 5%; overflow:hidden}
+.feature a {display:inline-block; margin:8px 18px 0 0}
+img {width:100%; height:auto}
+h2,h2 a {font-size:clamp(32px,4vw,55px); font-weight:700}
+.finance {padding:60px 0; align-items:center}
+.finance a {font-size:clamp(28px,3vw,38px)}
+#experience,footer {border-top:1px solid var(--line); padding:54px 0}
+dl {grid-template-columns:1fr 2fr; gap:24px; margin:40px 0 0}
+dt {font-weight:600}
+dd {margin:0}
+@media(max-width:740px) {
+  body {font-size:17px}
+  nav a,footer a,.intro a {font-size:14px}
+  .label {letter-spacing:.06em; font-size:.75rem}
+  .button {padding:12px; margin-right:12px}
+  .feature,.finance,dl {grid-template-columns:1fr; gap:0}
+  .feature {padding:0 7% 9%}
+  img {grid-row:1; max-width:320px; margin:auto}
+  .finance {padding:40px 0 24px}
+  dd {margin:4px 0 20px}
+  #experience,footer {padding:36px 0}
+}
